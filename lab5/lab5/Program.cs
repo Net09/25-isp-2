@@ -15,10 +15,10 @@ for (int i = 0; i < mas.Length; i++)
         close++;
 }
 
-Console.WriteLine("Количество открывающих скобок ");
-Console.WriteLine("Количество закрывающих скобок ");
+Console.WriteLine("Количество открывающих скобок");
+Console.WriteLine("Количество закрывающих скобок");
 
 if (open == close)
-    Console.WriteLine("\nЧисло открывающих и закрывающих скобок ОДИНАКОВОЕ");
+    Console.WriteLine("Число открывающих и закрывающих скобок ОДИНАКОВОЕ");
 else
-    Console.WriteLine("\nЧисло открывающих и закрывающих скобок РАЗНОЕ");
+    Console.WriteLine("Число открывающих и закрывающих скобок РАЗНОЕ");
